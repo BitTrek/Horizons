@@ -310,7 +310,7 @@
       },
       "name": "Featured collection",
       "settings": {
-        "collection": "populari",
+        "collection": "tiktok-zvaigznes",
         "layout_type": "carousel",
         "carousel_on_mobile": false,
         "max_products": 16,
